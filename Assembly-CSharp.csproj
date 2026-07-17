@@ -50,7 +50,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Script\Cemera\CameraFollow.cs" />
+    <Compile Include="Assets\Script\BaseCharacter\CharacterAnimation.cs" />
+    <Compile Include="Assets\Script\BaseCharacter\PlayerState.cs" />
     <Compile Include="Assets\Script\BaseCharacter\PlayerMovement.cs" />
+    <Compile Include="Assets\Script\BaseCharacter\BaseCharacter.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
