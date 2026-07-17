@@ -359,6 +359,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76414a0670217564e901b7b47149091c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  rawMovementInput: {x: 0, y: 0}
 --- !u!70 &930325503
 CapsuleCollider2D:
   m_ObjectHideFlags: 0

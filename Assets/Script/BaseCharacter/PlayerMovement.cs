@@ -1,44 +1,69 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
-[RequireComponent(typeof(BaseCharacter))] // Memastikan BaseCharacter otomatis terpasang
+[RequireComponent(typeof(BaseCharacter))]
 public class PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D rb; 
-    private BaseCharacter character; // Tempat menyimpan referensi ke BaseCharacter
+    private BaseCharacter character; 
+    
+    [HideInInspector] public Vector2 rawMovementInput; 
     private Vector2 movement;
-    private PlayerState previousState = PlayerState.Idle;
+
+    [Header("Stabilizer Settings")]
+    [Tooltip("Waktu toleransi untuk mempertahankan input diagonal (dalam detik)")]
+    public float diagonalBufferDuration = 0.06f; // Sekitar 3-4 frame toleransi
+    
+    private Vector2 lastValidDiagonal;
+    private float diagonalBufferTimer = 0f;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        character = GetComponent<BaseCharacter>(); // Mengambil komponen BaseCharacter
-        
-        // Debug kondisi awal mengambil data dari script BaseCharacter
-        Debug.Log($"<color=cyan>[State Awal]</color> Player memulai dengan kondisi: <b>{character.currentState}</b>");
+        character = GetComponent<BaseCharacter>();
     }
 
     void Update()
     {
-        // 1. Ambil Input WASD
-        movement.x = Input.GetAxisRaw("Horizontal");
-        movement.y = Input.GetAxisRaw("Vertical");
+        // 1. Ambil input mentah dari keyboard
+        Vector2 input = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+
+        // 2. LOGIKA STABILIZER DIAGONAL
+        if (input.x != 0 && input.y != 0)
+        {
+            // KONDISI A: Jika benar-benar menekan diagonal (WA, WD, dll), simpan nilainya
+            lastValidDiagonal = input;
+            diagonalBufferTimer = diagonalBufferDuration; // Reset timer toleransi
+        }
+        else if (input == Vector2.zero)
+        {
+            // KONDISI B: Jika semua tombol dilepas, langsung matikan timer agar player responsif berhenti
+            diagonalBufferTimer = 0f;
+        }
+        else
+        {
+            // KONDISI C: Jika salah satu sumbu mendadak drop ke 0 (tapi tidak berhenti total)
+            if (diagonalBufferTimer > 0f)
+            {
+                diagonalBufferTimer -= Time.deltaTime;
+                input = lastValidDiagonal; // Paksa input tetap bernilai diagonal terakhir
+            }
+        }
+
+        // 3. Masukkan input yang sudah distabilkan ke variabel pergerakan
+        rawMovementInput = input;
+        movement = rawMovementInput;
 
         if (movement.magnitude > 1f)
         {
             movement = movement.normalized;
         }
 
-        // 2. Jalankan logika State dan Kecepatan (Data disimpan di script character)
         DeterminePlayerState();
-
-        // 3. Debug cek perubahan state
-        CheckStateChange();
     }
 
     void FixedUpdate()
     {
-        // Gerakkan player menggunakan activeSpeed dari script BaseCharacter
         rb.MovePosition(rb.position + movement * character.activeSpeed * Time.fixedDeltaTime);
     }
 
@@ -54,23 +79,13 @@ public class PlayerMovement : MonoBehaviour
             if (Input.GetKey(KeyCode.LeftShift))
             {
                 character.currentState = PlayerState.Run;
-                character.activeSpeed = character.runSpeed; // Mengambil nilai runSpeed dari BaseCharacter
+                character.activeSpeed = character.runSpeed;
             }
             else 
             {
                 character.currentState = PlayerState.Walk;
-                character.activeSpeed = character.walkSpeed; // Mengambil nilai walkSpeed dari BaseCharacter
+                character.activeSpeed = character.walkSpeed;
             }
-        }
-    }
-
-    void CheckStateChange()
-    {
-        // Cek perubahan berdasarkan data di BaseCharacter
-        if (character.currentState != previousState)
-        {
-            Debug.Log($"<color=orange>[State Perubahan]</color> <b>{previousState}</b> ➔ <color=green><b>{character.currentState}</b></color> (Kecepatan: {character.activeSpeed})");
-            previousState = character.currentState;
         }
     }
 }
