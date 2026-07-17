@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 072898fe0c439e2469372b35147f28f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7457269561572609601
+    second: bird_fly_animation 1_0
+  - first:
+      213: -7820276626848555381
+    second: bird_fly_animation 1_1
+  - first:
+      213: 7571976983346776946
+    second: bird_fly_animation 1_2
+  - first:
+      213: 8154467319958041957
+    second: bird_fly_animation 1_3
+  - first:
+      213: 6854170010322543863
+    second: bird_fly_animation 1_4
+  - first:
+      213: -2222096205092629086
+    second: bird_fly_animation 1_5
+  - first:
+      213: 7833112322740633171
+    second: bird_fly_animation 1_6
+  - first:
+      213: -3740083749295787725
+    second: bird_fly_animation 1_7
+  - first:
+      213: 846901650270180438
+    second: bird_fly_animation 1_8
+  - first:
+      213: -1020177577135701710
+    second: bird_fly_animation 1_9
+  - first:
+      213: -4423654125362602502
+    second: bird_fly_animation 1_10
+  - first:
+      213: 5383432758219869139
+    second: bird_fly_animation 1_11
+  - first:
+      213: -8028705945015623357
+    second: bird_fly_animation 1_12
+  - first:
+      213: -5903938835265196234
+    second: bird_fly_animation 1_13
+  - first:
+      213: -6237362862649666152
+    second: bird_fly_animation 1_14
+  - first:
+      213: 4331036918091644821
+    second: bird_fly_animation 1_15
+  - first:
+      213: 4470493873913472684
+    second: bird_fly_animation 1_16
+  - first:
+      213: -41133159275549204
+    second: bird_fly_animation 1_17
+  - first:
+      213: -2801742576733474700
+    second: bird_fly_animation 1_18
+  - first:
+      213: -4294167341173167134
+    second: bird_fly_animation 1_19
+  - first:
+      213: -7523947501202425654
+    second: bird_fly_animation 1_20
+  - first:
+      213: 8889372412381228246
+    second: bird_fly_animation 1_21
+  - first:
+      213: 6823024047936522653
+    second: bird_fly_animation 1_22
+  - first:
+      213: 1026243528174801416
+    second: bird_fly_animation 1_23
+  - first:
+      213: -4736274055720405503
+    second: bird_fly_animation 1_24
+  - first:
+      213: 6808800366861023709
+    second: bird_fly_animation 1_25
+  - first:
+      213: -3025529198975544360
+    second: bird_fly_animation 1_26
+  - first:
+      213: 5793439591876850649
+    second: bird_fly_animation 1_27
+  - first:
+      213: 1776226737278304357
+    second: bird_fly_animation 1_28
+  - first:
+      213: 7246302327030499776
+    second: bird_fly_animation 1_29
+  - first:
+      213: -8018766400075629678
+    second: bird_fly_animation 1_30
+  - first:
+      213: 3746494952904406371
+    second: bird_fly_animation 1_31
+  - first:
+      213: 4785463281734560100
+    second: bird_fly_animation 1_32
+  - first:
+      213: 2279099983318055364
+    second: bird_fly_animation 1_33
+  - first:
+      213: -4288066334364079190
+    second: bird_fly_animation 1_34
+  - first:
+      213: 4718253410839672704
+    second: bird_fly_animation 1_35
+  - first:
+      213: -8954102167188248810
+    second: bird_fly_animation 1_36
+  - first:
+      213: -783114268806782536
+    second: bird_fly_animation 1_37
+  - first:
+      213: -6839071986200584855
+    second: bird_fly_animation 1_38
+  - first:
+      213: -9160245690769879971
+    second: bird_fly_animation 1_39
+  - first:
+      213: 6480411326769051113
+    second: bird_fly_animation 1_40
+  - first:
+      213: -2483267324158511412
+    second: bird_fly_animation 1_41
+  - first:
+      213: -8197618287977854678
+    second: bird_fly_animation 1_42
+  - first:
+      213: 5953457277052201431
+    second: bird_fly_animation 1_43
+  - first:
+      213: -8418870832128651916
+    second: bird_fly_animation 1_44
+  - first:
+      213: 109699193436620182
+    second: bird_fly_animation 1_45
+  - first:
+      213: -1634644419581777811
+    second: bird_fly_animation 1_46
+  - first:
+      213: -2381870377630805338
+    second: bird_fly_animation 1_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bird_fly_animation 1_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 992
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e4edbe72b8d7760800000000000000
+      internalID: 7457269561572609601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_1
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 992
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ed66b67dbc87390800000000000000
+      internalID: -7820276626848555381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 992
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b81d3c2f0151960800000000000000
+      internalID: 7571976983346776946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_3
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 928
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56571a2c2dc7a2170800000000000000
+      internalID: 8154467319958041957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 928
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f429673f47ee1f50800000000000000
+      internalID: 6854170010322543863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 928
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5d5be46478921e0800000000000000
+      internalID: -2222096205092629086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 864
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eb0bae72ec4bc60800000000000000
+      internalID: 7833112322740633171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_7
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 864
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331730555ad881cc0800000000000000
+      internalID: -3740083749295787725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_8
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 864
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654db08509cc0cb00800000000000000
+      internalID: 846901650270180438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_9
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 797
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231020316e997d1f0800000000000000
+      internalID: -1020177577135701710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_10
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 797
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd1290b2060c92c0800000000000000
+      internalID: -4423654125362602502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_11
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 797
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db85e9229bc5ba40800000000000000
+      internalID: 5383432758219869139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 730
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341e64d1b7e449090800000000000000
+      internalID: -8028705945015623357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_13
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 730
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f6264e8eef01ea0800000000000000
+      internalID: -5903938835265196234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_14
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 730
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8959d8cf58f6079a0800000000000000
+      internalID: -6237362862649666152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_15
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 662
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f74f3512fea1c30800000000000000
+      internalID: 4331036918091644821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_16
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 662
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca62c2d1e726a0e30800000000000000
+      internalID: 4470493873913472684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_17
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 662
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced24ec0c9ddd6ff0800000000000000
+      internalID: -41133159275549204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_18
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 594
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470b6b188f53e19d0800000000000000
+      internalID: -2801742576733474700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_19
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 594
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb2a4ffd8d0864c0800000000000000
+      internalID: -4294167341173167134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_20
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 594
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8342a7c91959790800000000000000
+      internalID: -7523947501202425654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_21
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 526
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dce3247c156d5b70800000000000000
+      internalID: 8889372412381228246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_22
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 526
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99443fb83040be50800000000000000
+      internalID: 6823024047936522653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_23
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 526
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80217e53d03fd3e00800000000000000
+      internalID: 1026243528174801416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 458
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106f2e517df554eb0800000000000000
+      internalID: -4736274055720405503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 458
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9fc4debd7bd7e50800000000000000
+      internalID: 6808800366861023709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_26
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 458
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d39d7539392306d0800000000000000
+      internalID: -3025529198975544360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 391
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3f0852d9e666050800000000000000
+      internalID: 5793439591876850649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 391
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56046048ecc66a810800000000000000
+      internalID: 1776226737278304357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_29
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 391
+        width: 64
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c94db9e299009460800000000000000
+      internalID: 7246302327030499776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_30
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 265
+        width: 71
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b77a2c17e97b090800000000000000
+      internalID: -8018766400075629678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_31
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 301
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36539a45f493ef330800000000000000
+      internalID: 3746494952904406371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_32
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 265
+        width: 71
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469a6711081696240800000000000000
+      internalID: 4785463281734560100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 301
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c975411c5df0af10800000000000000
+      internalID: 2279099983318055364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_34
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 265
+        width: 71
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabeae6536abd74c0800000000000000
+      internalID: -4288066334364079190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_35
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 301
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087bf519a7a9a7140800000000000000
+      internalID: 4718253410839672704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_36
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 237
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61760321583acb380800000000000000
+      internalID: -8954102167188248810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_37
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 237
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b16b3db8b1d125f0800000000000000
+      internalID: -783114268806782536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_38
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 237
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d5035734cb611a0800000000000000
+      internalID: -6839071986200584855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_39
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 173
+        width: 66
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ccb5ac31540e080800000000000000
+      internalID: -9160245690769879971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_40
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 173
+        width: 66
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5bc7a54cb0fe950800000000000000
+      internalID: 6480411326769051113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_41
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 173
+        width: 66
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6723d8689a98dd0800000000000000
+      internalID: -2483267324158511412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_42
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 109
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2985d499953c3e80800000000000000
+      internalID: -8197618287977854678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_43
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 109
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d92928c9ddee9250800000000000000
+      internalID: 5953457277052201431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_44
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 109
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d031155992a2b80800000000000000
+      internalID: -8418870832128651916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_45
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 51
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695cfe0d5dab58100800000000000000
+      internalID: 109699193436620182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_46
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 51
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68e0c4af839059e0800000000000000
+      internalID: -1634644419581777811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bird_fly_animation 1_47
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 51
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a25a40e285e1fed0800000000000000
+      internalID: -2381870377630805338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bird_fly_animation 1_0: 7457269561572609601
+      bird_fly_animation 1_1: -7820276626848555381
+      bird_fly_animation 1_10: -4423654125362602502
+      bird_fly_animation 1_11: 5383432758219869139
+      bird_fly_animation 1_12: -8028705945015623357
+      bird_fly_animation 1_13: -5903938835265196234
+      bird_fly_animation 1_14: -6237362862649666152
+      bird_fly_animation 1_15: 4331036918091644821
+      bird_fly_animation 1_16: 4470493873913472684
+      bird_fly_animation 1_17: -41133159275549204
+      bird_fly_animation 1_18: -2801742576733474700
+      bird_fly_animation 1_19: -4294167341173167134
+      bird_fly_animation 1_2: 7571976983346776946
+      bird_fly_animation 1_20: -7523947501202425654
+      bird_fly_animation 1_21: 8889372412381228246
+      bird_fly_animation 1_22: 6823024047936522653
+      bird_fly_animation 1_23: 1026243528174801416
+      bird_fly_animation 1_24: -4736274055720405503
+      bird_fly_animation 1_25: 6808800366861023709
+      bird_fly_animation 1_26: -3025529198975544360
+      bird_fly_animation 1_27: 5793439591876850649
+      bird_fly_animation 1_28: 1776226737278304357
+      bird_fly_animation 1_29: 7246302327030499776
+      bird_fly_animation 1_3: 8154467319958041957
+      bird_fly_animation 1_30: -8018766400075629678
+      bird_fly_animation 1_31: 3746494952904406371
+      bird_fly_animation 1_32: 4785463281734560100
+      bird_fly_animation 1_33: 2279099983318055364
+      bird_fly_animation 1_34: -4288066334364079190
+      bird_fly_animation 1_35: 4718253410839672704
+      bird_fly_animation 1_36: -8954102167188248810
+      bird_fly_animation 1_37: -783114268806782536
+      bird_fly_animation 1_38: -6839071986200584855
+      bird_fly_animation 1_39: -9160245690769879971
+      bird_fly_animation 1_4: 6854170010322543863
+      bird_fly_animation 1_40: 6480411326769051113
+      bird_fly_animation 1_41: -2483267324158511412
+      bird_fly_animation 1_42: -8197618287977854678
+      bird_fly_animation 1_43: 5953457277052201431
+      bird_fly_animation 1_44: -8418870832128651916
+      bird_fly_animation 1_45: 109699193436620182
+      bird_fly_animation 1_46: -1634644419581777811
+      bird_fly_animation 1_47: -2381870377630805338
+      bird_fly_animation 1_5: -2222096205092629086
+      bird_fly_animation 1_6: 7833112322740633171
+      bird_fly_animation 1_7: -3740083749295787725
+      bird_fly_animation 1_8: 846901650270180438
+      bird_fly_animation 1_9: -1020177577135701710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
