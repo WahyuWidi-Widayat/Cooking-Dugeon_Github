@@ -32,32 +32,26 @@ public class CharacterAnimation : MonoBehaviour
         Vector2 currentInput = movementScript.rawMovementInput;
 
         // 2. Tentukan apakah player sedang bergerak atau tidak
-        bool isMoving = (character.currentState != PlayerState.Idle);
+        bool isMoving = (character.currentState == PlayerState.Walk || character.currentState == PlayerState.Run);
+        bool isAttacking = (character.currentState == PlayerState.Attack);
 
         // 3. Logika Arah Hadap (Kritis untuk 8 Sumbu & Idle)
-        if (isMoving)
+            if (isMoving)
         {
-            // Jika bergerak, update Blend Tree berdasarkan arah pergerakan sekarang
             animator.SetFloat("InputX", currentInput.x);
             animator.SetFloat("InputY", currentInput.y);
-
-            // Simpan arah ini sebagai arah terakhir dilihat
-            // (Agar saat Idle, player tetap hadap arah terakhir)
             lastLookDirection = currentInput;
         }
         else
         {
-            // Jika diam (Idle), gunakan arah terakhir yang disimpan
+            // Saat Idle ATAU Attack, gunakan arah terakhir yang disimpan (lastLookDirection)
             animator.SetFloat("InputX", lastLookDirection.x);
             animator.SetFloat("InputY", lastLookDirection.y);
         }
 
-        // 4. Update Parameter State Boolean
-        // Beritahu Animator apakah sedang bergerak atau diam
+        // Kirim data ke parameter Animator
         animator.SetBool("IsMoving", isMoving);
-
-        // Beritahu Animator apakah sedang berlari (Run)
-        // Kita bandingkan state dari BaseCharacter
         animator.SetBool("IsRunning", character.currentState == PlayerState.Run);
+        animator.SetBool("IsAttacking", isAttacking); // ◄ Parameter baru untuk Animator
     }
 }

@@ -2,5 +2,6 @@ public enum PlayerState
 {
     Idle,
     Walk,
-    Run
+    Run,
+    Attack
 }

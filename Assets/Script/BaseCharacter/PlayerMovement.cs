@@ -11,9 +11,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 movement;
 
     [Header("Stabilizer Settings")]
-    [Tooltip("Waktu toleransi untuk mempertahankan input diagonal (dalam detik)")]
-    public float diagonalBufferDuration = 0.06f; // Sekitar 3-4 frame toleransi
-    
+    public float diagonalBufferDuration = 0.06f; 
     private Vector2 lastValidDiagonal;
     private float diagonalBufferTimer = 0f;
 
@@ -25,34 +23,44 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        // 1. Ambil input mentah dari keyboard
+        // PENGAMAN INPUT: Jika sedang menyerang, abaikan tombol WASD total
+        if (character.currentState == PlayerState.Attack)
+        {
+            rawMovementInput = Vector2.zero;
+            movement = Vector2.zero;
+            return; 
+        }
+
+        // Ambil input mentah keyboard
         Vector2 input = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
 
-        // 2. LOGIKA STABILIZER DIAGONAL
+        // Logika Stabilizer Diagonal
         if (input.x != 0 && input.y != 0)
         {
-            // KONDISI A: Jika benar-benar menekan diagonal (WA, WD, dll), simpan nilainya
             lastValidDiagonal = input;
-            diagonalBufferTimer = diagonalBufferDuration; // Reset timer toleransi
+            diagonalBufferTimer = diagonalBufferDuration;
         }
         else if (input == Vector2.zero)
         {
-            // KONDISI B: Jika semua tombol dilepas, langsung matikan timer agar player responsif berhenti
             diagonalBufferTimer = 0f;
         }
         else
         {
-            // KONDISI C: Jika salah satu sumbu mendadak drop ke 0 (tapi tidak berhenti total)
             if (diagonalBufferTimer > 0f)
             {
                 diagonalBufferTimer -= Time.deltaTime;
-                input = lastValidDiagonal; // Paksa input tetap bernilai diagonal terakhir
+                input = lastValidDiagonal;
             }
         }
 
-        // 3. Masukkan input yang sudah distabilkan ke variabel pergerakan
         rawMovementInput = input;
         movement = rawMovementInput;
+
+        // Simpan arah hadap terakhir ke data BaseCharacter
+        if (rawMovementInput != Vector2.zero)
+        {
+            character.facingDirection = rawMovementInput.normalized;
+        }
 
         if (movement.magnitude > 1f)
         {
@@ -64,6 +72,14 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+        // PENGAMAN FISIKA: Hentikan laju badan seketika saat menyerang (anti-meluncur)
+        if (character.currentState == PlayerState.Attack)
+        {
+            // Catatan: Jika menggunakan Unity versi sangat lama, ganti linearVelocity menjadi velocity
+            rb.linearVelocity = Vector2.zero; 
+            return;
+        }
+
         rb.MovePosition(rb.position + movement * character.activeSpeed * Time.fixedDeltaTime);
     }
 
